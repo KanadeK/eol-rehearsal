@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eol-rehearsal"
+version = "0.1.0"
+description = "Measure native Git checkout conversions and renormalization in isolated profile snapshots"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "KanadeK"}]
+dependencies = []
+keywords = ["cli", "testing", "developer-tools"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+
+[project.urls]
+Repository = "https://github.com/KanadeK/eol-rehearsal"
+Issues = "https://github.com/KanadeK/eol-rehearsal/issues"
+
+[project.scripts]
+eol-rehearsal = "eol_rehearsal.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B"]
