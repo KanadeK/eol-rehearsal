@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Measure native Git checkout conversions and renormalization in isolated profile snapshots"
 readme = "README.md"
 requires-python = ">=3.11"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 authors = [{name = "KanadeK"}]
 dependencies = []
 keywords = ["cli", "testing", "developer-tools"]
